@@ -5,7 +5,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Undergraduate+student;Arch+Linux+user;Python+%C2%B7+Shell+%C2%B7+Automation;Genshin+Impact+player;Furina+fan" alt="Typing SVG" />
   </a>
 
-  <p>你好，我是 Furina 👋<br/>一个在读本科生，喜欢折腾 Arch Linux、写点小工具，也是《原神》玩家和芙宁娜的粉丝。</p>
+  <p>你好，我是 Furina 👋<br/>一个在读本科生，喜欢折腾 Arch Linux，芙宁娜的粉丝。</p>
   <p>这里主要记录我的折腾过程、小项目和一些日常。</p>
 
   <a href="https://github.com/sbgxtshxt?tab=repositories">
@@ -19,9 +19,9 @@
 
 ## About me
 
-- 🎓 在读本科生
+- 🎓 本科生
 - 🐧 日常使用 Arch Linux，喜欢折腾 Linux 桌面、自动化和各种小工具
-- 🐍 常用 Python 和 Shell 写脚本，也在接触 Rust / Kotlin
+- 🐍 常用 Python 和 Shell ，也在接触 C 和 Rust
 - 📦 维护 [Arch-Repo](https://github.com/sbgxtshxt/Arch-Repo)，一个自动构建和签名的 pacman 仓库
 - 🌊 喜欢《原神》里的芙宁娜，所以也叫 Furina
 
@@ -38,19 +38,14 @@
 
 ## Setup
 
-- 🖥 **OS**: Arch Linux (x86_64)
-- 🪟 **桌面**: [niri](https://github.com/YaLTeR/niri) + [DMS / Dux Shell](https://github.com/duxlabs-dev/dux-shell)（Wayland 滚动平铺，前 DankMaterialShell）
+- 🖥 **OS**: Arch Linux
+- 🪟 **桌面**: [niri](https://github.com/YaLTeR/niri) + [DMS / Dux Shell](https://github.com/duxlabs-dev/dux-shell)
 - 🐚 **Shell**: zsh
 - 💻 **终端**: kitty
-- 📝 **编辑器**: Neovim
 
 ## Quote
 
-> 天才是 1% 的灵感加 99% 的 Token。
->
-> —— xQc（AI 圈梗）
-
-Genius is 1% inspiration, 99% tokens. 这句是对爱迪生名言的 AI 圈改写：把“99% 的汗水”换成了“99% 的 Token”，调侃如今 vibe coding 烧 token 的日常。
+> 天才是 1% 的灵感加 99% 的 Token。 —— xQc
 
 ## Featured project
 
@@ -64,9 +59,8 @@ A personal signed pacman repository for Arch Linux x86_64. GitHub Actions tracks
 ## Currently
 
 - 折腾 Arch Linux 桌面配置和自动化脚本
-- 用 Python / Shell 写点小工具，偶尔学 Rust 和 Kotlin
+- 折腾 Rust 和 Kotlin
 - 维护 [Arch-Repo](https://github.com/sbgxtshxt/Arch-Repo)
-- 玩《原神》（芙宁娜厨，当然）
 
 ## GitHub stats
 
